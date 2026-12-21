@@ -1,4 +1,4 @@
-## Hi, I'm Adhavan👋
+# Hi, I'm Adhavan👋
 
 Chemical engineer building things with code, CFD, and 3D printing.
 
