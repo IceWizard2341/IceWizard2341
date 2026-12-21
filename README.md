@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hi, I'm Adhavan👋
+
+Chemical engineer building things with code, CFD, and 3D printing.
+
+### Currently Working on
+- - **6-DOF Robot Arm** — 3D-printed arm controlled with Arduino + Python (in progress)
+- Learning Ansys CFD
+
+### Tools I use
+Python · Arduino · Git · Solidworks · OrcaSlicer
 
 <!--
 **IceWizard2341/IceWizard2341** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
